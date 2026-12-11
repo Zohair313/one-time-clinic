@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import logoImg from '../../pictures/logo.svg'
+import logoImg from '../../pictures/nowhairtime-cover.jpg'
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
