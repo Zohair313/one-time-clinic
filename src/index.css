@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+/* Center the two remaining team cards on desktop */
+@media screen and (min-width: 992px) {
+  #w-node-_3a342d2f-afe1-f6ed-cd6e-a1d8ec1080ba-b8ddf9d5 {
+    grid-area: 1 / 2 / 2 / 4;
+  }
+
+  #w-node-c90e320c-b1d9-8139-b40d-326a5a6dd216-b8ddf9d5 {
+    grid-area: 1 / 4 / 2 / 6;
+  }
+}
