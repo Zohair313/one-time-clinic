@@ -1,5 +1,6 @@
 import React from 'react'
-import journeyImage from '../../Start Your Journey1.jpg'
+import journeyImage from '../../pictures/600_serv2.webp'
+import ctaBackground from '../../pictures/clinic-lounge-corridor-sm.jpg'
 
 export default function CtaSection() {
   return (
@@ -7,20 +8,14 @@ export default function CtaSection() {
       <div className="section-cta_container">
         {/* Background image that scales up from center on scroll */}
         <div className="section-cta_image-wrapper">
-          <img
-            sizes="100vw"
-            src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/6a1335e4117bd9c5fdfe22a1_45890c340678131ced08f99d35e80240_ChatGPT%20Image%20May%2025%2C%202026%2C%2001_31_04%20AM.webp"
-            alt="Green plant casting shadow on beige wall with curved architectural shapes and soft lighting."
-            loading="lazy"
-            className="section-cta_image"
-          />
+          <img sizes="100vw" src={ctaBackground} alt="Calm, modern corridor at One Time Clinic." loading="lazy" className="section-cta_image" />
           <div className="image-overlay-dark"></div>
         </div>
 
         {/* Center Headline that fades out as you scroll */}
         <div className="section-cta_headline-wrapper">
           <div className="section-cta_headline">
-            <h2>A better culinary education <span className="text-style-serif">begins here.</span></h2>
+            <h2>A better hair restoration <span className="text-style-serif">begins here.</span></h2>
           </div>
         </div>
 
@@ -31,7 +26,7 @@ export default function CtaSection() {
               <img
                 sizes="100vw"
                 src={journeyImage}
-                alt="Chef holding a freshly plated dish against a beige background."
+                alt="Hair transplant service at One Time Clinic."
                 loading="lazy"
                 className="section-cta_card-image"
               />
@@ -39,10 +34,10 @@ export default function CtaSection() {
             <div className="section-cta_card-content">
               <div className="section-cta_card-heading">
                 <div className="section-cta_card-headline">
-                  <h3>Start Your Journey <br />to Culinary Mastery</h3>
+                  <h3>Start Your Journey <br />to Natural Confidence</h3>
                 </div>
                 <div className="section-cta_card-subheadline">
-                  <p>Experience culinary training designed around craft, precision, and real-world results.</p>
+                  <p>Experience hair restoration designed around precision, care, and real-world results.</p>
                 </div>
               </div>
               <div className="section-cta_card-cta">
@@ -54,8 +49,8 @@ export default function CtaSection() {
                   className="button is-button w-inline-block"
                 >
                   <div className="button_text-wrapper">
-                    <div className="button_text is-static"><div>Apply Now</div></div>
-                    <div className="button_text is-absolute"><div>Apply Now</div></div>
+                    <div className="button_text is-static"><div>Book Consultation</div></div>
+                    <div className="button_text is-absolute"><div>Book Consultation</div></div>
                   </div>
                 </a>
               </div>

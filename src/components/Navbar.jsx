@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import logoImg from '../../logo.jpg'
+import logoImg from '../../pictures/logo.svg'
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -15,7 +15,7 @@ export default function Navbar() {
                 <img
                   sizes="(max-width: 1749px) 100vw, 1749px"
                   src={logoImg}
-                  alt="ElaCi Culinary Institute logo"
+                  alt="One Time Clinic logo"
                   loading="lazy"
                   className="nav_brand-image"
                 />
@@ -24,7 +24,7 @@ export default function Navbar() {
             <div className={`nav_menu ${mobileOpen ? 'is-open' : ''}`}>
               <a href="/" aria-current="page" className="nav_menu-item w-inline-block w--current"><div>Home</div></a>
               <a href="#about" className="nav_menu-item w-inline-block"><div>About</div></a>
-              <a href="#services" className="nav_menu-item w-inline-block"><div>Programs</div></a>
+              <a href="#services" className="nav_menu-item w-inline-block"><div>Services</div></a>
               <a href="#contact" className="nav_menu-item w-inline-block"><div>Contact</div></a>
             </div>
           </div>
@@ -32,7 +32,7 @@ export default function Navbar() {
           <div className="nav_right-content">
             {/* Single Phone Link */}
             <div className="nav_phone">
-              <a href="tel:+1(310)555-2486" className="nav-phone-text-icon_component w-inline-block">
+              <a href="tel:+995322252486" className="nav-phone-text-icon_component w-inline-block">
                 <div className="nav-phone-text-icon_container">
                   <div className="nav-phone-text-icon_icon-wrapper is-white">
                     <div className="nav-phone-text-icon_icon is-absolute">
@@ -53,7 +53,7 @@ export default function Navbar() {
                     </div>
                   </div>
                 </div>
-                <div className="text-weight-medium">+1 (310) 555-2486</div>
+                <div className="text-weight-medium">+995 32 2 25 24 86</div>
               </a>
             </div>
 
@@ -64,8 +64,8 @@ export default function Navbar() {
                 className="button is-nav w-variant-717cac5e-ce00-048b-d6dd-956a1b3ec778 w-inline-block"
               >
                 <div className="button_text-wrapper">
-                  <div className="button_text is-static"><div>Apply Now</div></div>
-                  <div className="button_text is-absolute"><div>Apply Now</div></div>
+                  <div className="button_text is-static"><div>Book Now</div></div>
+                  <div className="button_text is-absolute"><div>Book Now</div></div>
                 </div>
                 <div className="button_icon-nav">
                   <div className="button_bullet-nav w-variant-717cac5e-ce00-048b-d6dd-956a1b3ec778"></div>
@@ -75,7 +75,7 @@ export default function Navbar() {
 
             {/* Mobile phone & trigger */}
             <div className="nav_phone-mobile">
-              <a href="tel:+1(310)555-2486" className="button-icon_component w-inline-block">
+              <a href="tel:+995322252486" className="button-icon_component w-inline-block">
                 <div className="button-icon_icon-wrapper">
                   <div className="button-icon_icon is-static">
                     <img
@@ -118,7 +118,7 @@ export default function Navbar() {
                   <img
                     sizes="(max-width: 1749px) 100vw, 1749px"
                     src={logoImg}
-                    alt="ElaCi Culinary Institute logo"
+                    alt="One Time Clinic logo"
                     loading="lazy"
                     className="nav-menu-overlay_brand-image"
                   />
@@ -182,7 +182,7 @@ export default function Navbar() {
                       </div>
                     </div>
                   </a>
-                  <a href="https://www.facebook.com/ELACICHEF/" className="button-icon_component w-inline-block">
+                  <a href="https://www.facebook.com/" className="button-icon_component w-inline-block">
                     <div className="button-icon_icon-wrapper">
                       <div className="button-icon_icon is-static">
                         <img loading="lazy" src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69f8b8156c0d6725917eb311_facebook-logo-fill.svg" alt="" className="icon-1x1-medium" />
@@ -204,7 +204,7 @@ export default function Navbar() {
                   </a>
                 </div>
                 <div className="nav-menu-overlay_copyright">
-                  <p><span className="text-color-secondary">Copyright © 2026</span> <br />ElaCi Culinary Institute. All rights reserved.</p>
+                  <p><span className="text-color-secondary">Copyright © 2026</span> <br />One Time Clinic. All rights reserved.</p>
                 </div>
               </div>
             </div>
