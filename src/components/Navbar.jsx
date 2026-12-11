@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
-import logoImg from '../../pictures/nowhairtime-cover.jpg'
+import logoDark from '../../pictures/nht-logo-dark.png'
+import logoLight from '../../pictures/nht-logo.png'
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -14,7 +15,7 @@ export default function Navbar() {
               <div className="nav_brand-image-wrapper is-black">
                 <img
                   sizes="(max-width: 1749px) 100vw, 1749px"
-                  src={logoImg}
+                  src={logoDark}
                   alt="Now Hair Time logo"
                   loading="lazy"
                   className="nav_brand-image"
@@ -117,7 +118,7 @@ export default function Navbar() {
                 <div className="nav-menu-overlay_brand">
                   <img
                     sizes="(max-width: 1749px) 100vw, 1749px"
-                    src={logoImg}
+                    src={logoLight}
                     alt="Now Hair Time logo"
                     loading="lazy"
                     className="nav-menu-overlay_brand-image"
