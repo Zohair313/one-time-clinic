@@ -1,6 +1,6 @@
-# One Time Clinic Web Application
+# Now Hair Time Web Application
 
-A modern, responsive website for One Time Clinic — a hair transplant and aesthetic clinic in Tbilisi, Georgia. Built with React 19, Vite, and Tailwind CSS.
+A modern, responsive website for Now Hair Time — a hair transplant clinic in Pendik, Istanbul, Türkiye. Built with React 19, Vite, and Tailwind CSS.
 
 ## Sections
 

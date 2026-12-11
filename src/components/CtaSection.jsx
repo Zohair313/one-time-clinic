@@ -8,7 +8,7 @@ export default function CtaSection() {
       <div className="section-cta_container">
         {/* Background image that scales up from center on scroll */}
         <div className="section-cta_image-wrapper">
-          <img sizes="100vw" src={ctaBackground} alt="Calm, modern corridor at One Time Clinic." loading="lazy" className="section-cta_image" />
+          <img sizes="100vw" src={ctaBackground} alt="Calm, modern corridor at Now Hair Time." loading="lazy" className="section-cta_image" />
           <div className="image-overlay-dark"></div>
         </div>
 
@@ -26,7 +26,7 @@ export default function CtaSection() {
               <img
                 sizes="100vw"
                 src={journeyImage}
-                alt="Hair transplant service at One Time Clinic."
+                alt="Hair transplant service at Now Hair Time."
                 loading="lazy"
                 className="section-cta_card-image"
               />
@@ -45,7 +45,7 @@ export default function CtaSection() {
                   data-wf--button--variant="primary"
                   data-wf-component-id="8a4fc2d7-ec1c-4c7d-2018-717fb3f38790"
                   data-wf-variant-state="base"
-                  href="https://acuityscheduling.com/"
+                  href="https://api.whatsapp.com/send/?phone=905398417553"
                   className="button is-button w-inline-block"
                 >
                   <div className="button_text-wrapper">

@@ -15,7 +15,7 @@ export default function Navbar() {
                 <img
                   sizes="(max-width: 1749px) 100vw, 1749px"
                   src={logoImg}
-                  alt="One Time Clinic logo"
+                  alt="Now Hair Time logo"
                   loading="lazy"
                   className="nav_brand-image"
                 />
@@ -32,7 +32,7 @@ export default function Navbar() {
           <div className="nav_right-content">
             {/* Single Phone Link */}
             <div className="nav_phone">
-              <a href="tel:+995322252486" className="nav-phone-text-icon_component w-inline-block">
+              <a href="tel:+905398417553" className="nav-phone-text-icon_component w-inline-block">
                 <div className="nav-phone-text-icon_container">
                   <div className="nav-phone-text-icon_icon-wrapper is-white">
                     <div className="nav-phone-text-icon_icon is-absolute">
@@ -53,14 +53,14 @@ export default function Navbar() {
                     </div>
                   </div>
                 </div>
-                <div className="text-weight-medium">+995 32 2 25 24 86</div>
+                <div className="text-weight-medium">+90 539 841 75 53</div>
               </a>
             </div>
 
             {/* Single Apply Now Button */}
             <div className="nav_cta">
               <a
-                href="https://acuityscheduling.com/"
+                href="https://api.whatsapp.com/send/?phone=905398417553"
                 className="button is-nav w-variant-717cac5e-ce00-048b-d6dd-956a1b3ec778 w-inline-block"
               >
                 <div className="button_text-wrapper">
@@ -75,7 +75,7 @@ export default function Navbar() {
 
             {/* Mobile phone & trigger */}
             <div className="nav_phone-mobile">
-              <a href="tel:+995322252486" className="button-icon_component w-inline-block">
+              <a href="tel:+905398417553" className="button-icon_component w-inline-block">
                 <div className="button-icon_icon-wrapper">
                   <div className="button-icon_icon is-static">
                     <img
@@ -118,7 +118,7 @@ export default function Navbar() {
                   <img
                     sizes="(max-width: 1749px) 100vw, 1749px"
                     src={logoImg}
-                    alt="One Time Clinic logo"
+                    alt="Now Hair Time logo"
                     loading="lazy"
                     className="nav-menu-overlay_brand-image"
                   />
@@ -162,7 +162,7 @@ export default function Navbar() {
             <div className="padding-global">
               <div className="nav-menu-overlay_socials-copyright">
                 <div className="nav-menu-overlay_socials-list">
-                  <a href="https://www.instagram.com" className="button-icon_component w-inline-block">
+                  <a href="https://www.instagram.com/now.hairtime/" className="button-icon_component w-inline-block">
                     <div className="button-icon_icon-wrapper">
                       <div className="button-icon_icon is-static">
                         <img loading="lazy" src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69f8b3f4b394a9eac8e3d58f_instagram-logo-fill.svg" alt="" className="icon-1x1-medium" />
@@ -172,7 +172,7 @@ export default function Navbar() {
                       </div>
                     </div>
                   </a>
-                  <a href="https://www.youtube.com" className="button-icon_component w-inline-block">
+                  <a href="https://www.youtube.com/channel/UC32oZ0QORUqAtVg6q-Ppu5g" className="button-icon_component w-inline-block">
                     <div className="button-icon_icon-wrapper">
                       <div className="button-icon_icon is-static">
                         <img loading="lazy" src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69f8b815e8fac943bf207bc1_youtube-logo-fill.svg" alt="" className="icon-1x1-medium" />
@@ -182,7 +182,7 @@ export default function Navbar() {
                       </div>
                     </div>
                   </a>
-                  <a href="https://www.facebook.com/" className="button-icon_component w-inline-block">
+                  <a href="https://www.facebook.com/nowhairtimeturkey/" className="button-icon_component w-inline-block">
                     <div className="button-icon_icon-wrapper">
                       <div className="button-icon_icon is-static">
                         <img loading="lazy" src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69f8b8156c0d6725917eb311_facebook-logo-fill.svg" alt="" className="icon-1x1-medium" />
@@ -192,7 +192,7 @@ export default function Navbar() {
                       </div>
                     </div>
                   </a>
-                  <a href="https://www.whatsapp.com" className="button-icon_component w-inline-block">
+                  <a href="https://api.whatsapp.com/send/?phone=905398417553" className="button-icon_component w-inline-block">
                     <div className="button-icon_icon-wrapper">
                       <div className="button-icon_icon is-static">
                         <img loading="lazy" src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69f8b815c374576dcac8a252_whatsapp-logo-fill.svg" alt="" className="icon-1x1-medium" />
@@ -204,7 +204,7 @@ export default function Navbar() {
                   </a>
                 </div>
                 <div className="nav-menu-overlay_copyright">
-                  <p><span className="text-color-secondary">Copyright © 2026</span> <br />One Time Clinic. All rights reserved.</p>
+                  <p><span className="text-color-secondary">Copyright © 2026</span> <br />Now Hair Time. All rights reserved.</p>
                 </div>
               </div>
             </div>
